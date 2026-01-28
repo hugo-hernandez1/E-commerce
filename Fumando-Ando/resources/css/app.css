@@ -1,0 +1,8 @@
+body {
+    font-family: sans-serif; /* Definir la fuente común */
+    font-size: 100%; /* Tamaño de fuente relativo al tamaño del navegador */
+    background-image: url('/imgs/Fondo.png');
+    background-size: cover;
+}
+
+

@@ -1,0 +1,97 @@
+.menu-color{
+    background-color: #785616;
+    color: #785616;
+    font-family: "DM Mono";
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.btn-comprar{
+    background-color: #785616;
+    color: rgba(255, 255, 255, 0.7); /* Color del texto con opacidad */
+    font-family: "DM Mono";
+    font-weight: bold;
+    border-color: #785616;
+    
+}
+
+.logo {
+    max-height: 20%;
+    background: #FFFFFF00;
+    border-radius: 2% 2% 2% 2%;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    transition: transform 0.2s;
+    max-width: 25%; /* Cambia este valor según sea necesario */
+    height: auto; /* Esto asegura que el tamaño se ajuste automáticamente */
+}
+.logo-container:active {
+    transform: scale(1.2);
+}
+
+body {
+    font-family: sans-serif; /* Definir la fuente común */
+    font-size: 100%; /* Tamaño de fuente relativo al tamaño del navegador */
+    background-image: url('/imgs/Fondo.png');
+    background-size: cover;
+}
+.centro{
+    margin-left: auto; /* Empuja el formulario hacia la derecha */
+    margin-right: auto; /* Empuja el formulario hacia la izquierda */
+    width: 65%;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Ocupa todo el espacio disponible */
+}
+
+.textoBusca[type="text"] {
+    width: 48%; /* Ocupa todo el ancho disponible */
+    height: 3.89%; /* 42px / 1080px */
+    padding: 0px 0.42% 0px 2.19%; /* 8px / 1920px, 42px / 1920px */
+    background: #FFFFFF;
+    color: #C0C0C0;
+    border-color: #C0C0C0;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 21px 21px 21px 21px;
+    font-weight: 400;
+    font-size: 100%; /* Tamaño de fuente relativo */
+    text-align: left;
+}
+
+.link-bar-3 {
+    width: 100%; 
+    height: 0.46%;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 1vw;
+    margin-top: 5%; /* Espacio entre el rectángulo y la barra de enlaces */
+}
+
+.link-bar-3 a {
+    text-decoration: none;
+    color: #FFFFFF;
+    margin: 0 10px; /* Espacio entre cada enlace */
+    position: relative; /* Para posicionar el pseudo-elemento */
+}
+
+.link-bar-3 a::after {
+    content: "|"; /* Contenido del pseudo-elemento */
+    position: absolute; /* Posición absoluta */
+    margin-left: 10px; /* Espacio entre el enlace y el pseudo-elemento */
+}
+
+.link-bar-3 a:hover,
+.link-bar-3-links a:hover {
+    text-decoration: underline;
+}
+
+.link-bar-3 a:last-child::after {
+    content: none; /* Ocultar la barra vertical después del último enlace */
+}

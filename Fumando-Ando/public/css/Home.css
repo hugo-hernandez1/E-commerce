@@ -1,0 +1,40 @@
+/* Estilos para el contenedor del rectángulo */
+.rectangle-container {
+    width: 62.23%; /* Ancho inicial del rectángulo */
+    position: relative;
+    margin-top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0; /* Inicialmente oculto */
+    background-color: #785616; /* Color del rectángulo */
+    padding: 10px 20px; /* Espaciado dentro del rectángulo */
+    border: 2px solid #FFFFFF; /* Borde del rectángulo */
+    border-radius: 10px; /* Radio de borde */
+    transition: width 1s ease-in-out, opacity 1s ease-in-out; /* Transición de animación */
+}
+
+
+
+/* Estilos para el texto */
+.fumando-ando-distributions {
+    color: #FFFFFF;
+    text-align: center; /* Centrar el texto */
+    font-family: "DM Mono";
+    font-weight: bold;
+    font-size: calc(5vw + 0.25rem); /* Tamaño de fuente responsivo */
+    text-align: center;
+    margin: 0; /* Elimina el margen predeterminado del párrafo */
+}
+
+.centered {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Mostrar el rectángulo cuando la clase visible se agrega al contenedor */
+.rectangle-container.visible {
+    opacity: 1;
+    width: 100%; /* Ancho final del rectángulo */
+}

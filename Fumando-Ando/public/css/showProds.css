@@ -1,0 +1,167 @@
+  /* Estilos para el contenedor del rectángulo */
+.rectangle-container2 {
+  width: 90%; /* Ancho inicial del rectángulo */
+  height: 100%;
+  position: relative;
+  margin-top: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #785616; /* Color del rectángulo */
+  padding: 10px 20px; /* Espaciado dentro del rectángulo */
+  border: 2px solid #FFFFFF; /* Borde del rectángulo */
+  border-radius: 10px; /* Radio de borde */
+  display: flex;
+
+}
+
+.price{
+  color: #FFFFFF;
+  font-family: "Source Sans 3";
+  font-weight: bold;
+  text-align: left;
+  font-size: clamp(10px, 1.3vw, 25px); /* Ajuste automático del tamaño de la fuente */
+}
+
+.price-strikethrough{
+  color: #FFFFFF;
+  font-family: "Source Sans 3";
+  text-align: left;
+  font-size: clamp(10px, 1.3vw, 20px); /* Ajuste automático del tamaño de la fuente */
+  text-decoration: line-through; /* Tachado del texto */
+}
+.discount{
+  color: #FFFFFF;
+  font-family: "Source Sans 3";
+  text-align: left;
+  font-size: clamp(10px, 1.3vw, 15px); /* Ajuste automático del tamaño de la fuente */
+  padding-right: 30%; /* Ajuste del padding */
+}
+
+
+
+
+
+
+.image-placeholder-3 {
+  max-width: 100%;
+	width: auto;
+	height:50%;
+	background: #F6F6F6;
+	border-radius: 2px 2px 2px 2px;
+  
+}
+
+.row{
+  margin-bottom: 5%;
+}
+
+.col-h:hover {
+  transition: transform 0.3s ease; /* Transición suave para el efecto */
+  margin-bottom: 2%;
+}
+
+@media (max-width: 768px) {
+  .img-filtr {
+    width: 40px !important;
+    height: auto; /* La altura se ajustará automáticamente según la anchura */
+    position: absolute;
+    margin-top: 1%;
+    left: 1%;
+  }
+  .manu-square {
+      margin-top: 45px !important;
+      width: 100px !important;
+
+  }
+  .menu-option {
+      font-size: 10px !important;
+  }
+}
+
+.col-h:hover {
+  transform: scale(1.1); /* Escalar la columna en un 10% al pasar el cursor */
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5); /* Sombra negra alrededor de la columna */
+}
+
+
+.name {
+  max-height: 2.4em; /* Aproximadamente dos líneas de altura */
+  line-height: 1.2em; /* Espaciado entre líneas */
+  overflow: hidden; /* Oculta el exceso de texto */
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Limita a dos líneas */
+  -webkit-box-orient: vertical;
+  color: #FFFFFF;
+  font-family: "Source Sans 3";
+  font-weight: bold;
+  text-align: left;
+  font-size: clamp(10px, 1.5vw, 25px); /* Ajuste automático del tamaño de la fuente */
+}
+
+
+.category {
+  max-height: 1em; /* Aproximadamente una línea de altura */
+  line-height: 1em; /* Espaciado entre líneas */
+  overflow: hidden; /* Oculta el exceso de texto */
+  display: -webkit-box;
+  -webkit-line-clamp: 1; /* Limita a una línea */
+  -webkit-box-orient: vertical;
+  font-size: clamp(10px, 1.5vw, 20px); /* Ajuste automático del tamaño de la fuente */
+  color: #FFFFFF;
+  font-family: "Source Sans 3";
+  text-align: left;
+}
+
+
+
+
+
+.img-filtr {
+  width: 5%;
+  height: auto; /* La altura se ajustará automáticamente según la anchura */
+  position: absolute;
+  margin-top: 1%;
+  left: 1%;
+}
+
+
+.manu-square {
+  margin-top: 6%;
+  margin-left: 1%;
+  padding: 8px; /* Ajuste del padding */
+  background: #785616;
+  border: 1px solid #FFFFFF;
+  border-radius: 10px;
+  border-style: solid;
+  position: absolute;
+  display: none; /* Ocultar el cuadrado inicialmente */
+  z-index: 2; /* Asegura que esté por encima del elemento rectangle */
+}
+
+.menu-option {
+  display: block;
+  color: #FFFFFF; /* Color del texto */
+  text-decoration: none; /* Quitar subrayado de los enlaces */
+  padding: 4px 8px; /* Ajuste del padding */
+  margin: 4px 0; /* Ajuste del margen entre opciones */
+  border-radius: 5px; /* Radio de borde de las opciones */
+  background-color: #a5671b; /* Color de fondo de las opciones */
+  font-family: "Source Sans 3";
+  font-size: 1vw;
+}
+
+.dropdown-menu{
+  background: #785616;
+  border: 1px solid #FFFFFF;
+  border-radius: 10px;
+  min-width: auto; /* Establecer el ancho mínimo a automático para que se ajuste al contenido */
+}
+
+/* Estilo cuando se pasa el ratón sobre las opciones */
+.menu-option:hover {
+  background-color: #d0802a; /* Cambio de color de fondo al pasar el ratón */
+  color: #FFFFFF; /* Color del texto */
+}
+
+
+

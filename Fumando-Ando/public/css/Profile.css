@@ -1,0 +1,44 @@
+/* Estilos para los labels fuera de los inputs */
+label {
+    color: white; /* Texto blanco para los labels */
+}
+
+/* Ajustes para la tarjeta del cuerpo principal */
+.card-body {
+    background-color: #785616; /* Color del rectángulo */
+}
+
+.card {
+    background-color: #785616; /* Color del rectángulo */
+}
+
+/* Estilos para el contenedor del rectángulo */
+.rectangle-container2 {
+    width: 90%; /* Ancho inicial del rectángulo */
+    height: auto; /* Adjusted for content size */
+    position: relative;
+    margin-top: 1%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #785616; /* Color del rectángulo */
+    padding: 10px 20px; /* Espaciado dentro del rectángulo */
+    border: 2px solid #FFFFFF; /* Borde del rectángulo */
+    border-radius: 10px; /* Radio de borde */
+    display: flex;
+    flex-direction: column; /* Stacks child elements vertically */
+    justify-content: center; /* Centers content vertically within the container */
+    align-items: center; /* Centers content horizontally within the container */
+}
+
+.card-header {
+    color: white;
+    padding: 10px;
+    border-radius: 5px 5px 0 0; /* Redondea solo las esquinas superiores */
+    text-align: center;
+}
+
+/* Specific style for the 'Create an Account' link */
+.create-account-link {
+    color: white; /* Set text color to white */
+    text-decoration: none; /* Optional: removes underline from link */
+}

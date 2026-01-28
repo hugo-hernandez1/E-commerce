@@ -1,0 +1,76 @@
+.casilla.selected {
+    opacity: 0.5; /* Opacidad del 50% cuando se selecciona */
+}
+
+.selected-text {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: #333; /* Color de fondo del texto 'selected' */
+    color: white; /* Color de texto del texto 'selected' */
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.counter, .counter-error {
+    position: relative;
+    margin-top: 1%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #006cfa; /* Color del rectángulo */
+    border: 2px solid #FFFFFF; /* Borde del rectángulo */
+    border-radius: 10px; /* Radio de borde */
+  
+}
+
+@media (max-width: 768px) {
+    .counter, .counter-error {
+        margin-top: 10%;
+        width: 90px !important;
+    }
+    .hidde{
+        display: none;
+    }
+    .img-filtr {
+        width: 40px !important;
+        height: auto; /* La altura se ajustará automáticamente según la anchura */
+        position: absolute;
+        margin-top: 1%;
+        left: 1%;
+    }
+    .manu-square {
+        margin-top: 45px !important;
+        width: 100px !important;
+  
+    }
+    .menu-option {
+        font-size: 10px !important;
+    }
+}
+
+.counter-error {
+    background-color: #ff0000; /* Color del rectángulo */
+}
+
+.title-container {
+    position: relative;
+    margin-top: 1%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #785616; /* Color del rectángulo */
+    border: 2px solid #FFFFFF; /* Borde del rectángulo */
+    border-radius: 10px; /* Radio de borde */
+  
+  }
+
+
+.title-name {
+    color: #FFFFFF;
+    font-family: "Source Sans 3";
+    font-weight: bold;
+ }
+
+ .special-size {
+    font-size: 12px; /* Tamaño de fuente específico para pantallas pequeñas */
+}
